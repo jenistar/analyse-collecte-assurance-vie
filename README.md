@@ -6,9 +6,9 @@
 
 Analyse d'une base de **291 835 mouvements hebdomadaires** de production d'épargne, couvrant 2024, 2025 et le début 2026. L'objectif : dégager les dynamiques d'activité (production, collecte nette, orientation vers les unités de compte) et en tirer des recommandations de pilotage. Les données sont anonymisées (marques M1 et M2, réseaux R1 à R4).
 
-## Aperçu du tableau de bord
+### 📊 Aperçu du Dashboard Power BI
 
-![Tableau de bord Power BI](dashboard/dashboard.png)
+![Dashboard Abeille Assurances](dashboard.png)
 
 ## Démarche
 
